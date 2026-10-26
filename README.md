@@ -1,59 +1,57 @@
-Sistema de Gestión de Terminales y Viajes
+# Sistema de Gestión de Terminales y Viajes
 
-Descripción
+Aplicación de consola desarrollada en C# como proyecto académico de Programación Orientada a Objetos.
 
-Aplicación de consola desarrollada en C# como proyecto académico para la gestión de compañías de transporte, terminales y viajes.
+El sistema permite administrar compañías de transporte, terminales y viajes, incorporando validaciones de datos y consultas para facilitar la gestión de la información.
 
-El sistema permite registrar y consultar información, administrar entidades y realizar búsquedas de viajes según distintos criterios.
+## Funcionalidades
 
-Funcionalidades
+### Gestión de compañías y terminales
+- Mantenimiento de compañías de transporte.
+- Mantenimiento de terminales nacionales.
+- Mantenimiento de terminales internacionales.
+- Listado de compañías registradas.
+- Listado de terminales.
 
-Mantenimiento de compañías de transporte.
+### Gestión de viajes
+- Registro de viajes asociados a compañías y terminales existentes.
+- Validación de los datos ingresados al registrar un viaje.
+- Control de cantidad de pasajeros, precio, andén y fechas.
+- Consulta de viajes por rango de fechas.
+- Consulta de viajes por terminal, mes y año.
 
-Mantenimiento de terminales nacionales.
+## Tecnologías utilizadas
 
-Mantenimiento de terminales internacionales.
+- **Lenguaje:** C#
+- **Plataforma:** .NET Framework 4.8
+- **Entorno de desarrollo:** Visual Studio
+- **Paradigma:** Programación Orientada a Objetos
 
-Registro de viajes asociados a compañías y terminales existentes.
+## Estructura del proyecto
 
-Listado de compañías registradas.
+El código se organiza en distintos archivos C# para separar las responsabilidades principales:
 
-Listado de terminales.
+- `Program.cs`: menú principal e interacción con el usuario.
+- `Logica.cs`: lógica de gestión y operaciones del sistema.
+- `Compañia.cs`: representación de las compañías de transporte.
+- `Terminal.cs`: representación de las terminales.
+- `Nacionales.cs`: terminales nacionales.
+- `Internacionales.cs`: terminales internacionales.
+- `Viajes.cs`: información y operaciones relacionadas con los viajes.
 
-Consulta de viajes por rango de fechas.
+## Ejecución del proyecto
 
-Consulta de viajes por terminal, mes y año.
+1. Descargar o clonar el repositorio.
+2. Abrir `Obligatorio POO2 2023.csproj` con Visual Studio.
+3. Compilar la solución.
+4. Ejecutar la aplicación desde Visual Studio.
 
-Validación de datos ingresados y manejo de errores.
-
-Tecnologías utilizadas
-
-C#
-
-.NET Framework 4.8
-
-Programación orientada a objetos
-
-Visual Studio
-
-Tipo de aplicación
-
-Aplicación de consola.
-
-Ejecución
-
-Clonar o descargar el repositorio.
-
-Abrir el archivo Obligatorio POO2 2023.csproj con Visual Studio.
-
-Compilar el proyecto.
-
-Ejecutar la aplicación desde Visual Studio.
-
-Estado del proyecto
+## Estado del proyecto
 
 Proyecto académico finalizado en su versión actual.
 
-Autor
+## Autor
 
-MauriRodMal - Mauricio Rodriguez
+**Mauricio Rodriguez**
+
+GitHub: [@MauriRodMal](https://github.com/MauriRodMal)
