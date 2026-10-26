@@ -60,8 +60,8 @@ GitHub: [@MauriRodMal](https://github.com/MauriRodMal)
 
 ### Menú principal
 
-![Menú principal del sistema](menu-principal.png)
+![Menú principal del sistema](menu-principal.PNG)
 
 ### Registro de un viaje
 
-![Registro de un viaje](registro-viaje.png)
+![Registro de un viaje](registro-viaje.PNG)
