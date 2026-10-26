@@ -55,3 +55,13 @@ Proyecto académico finalizado en su versión actual.
 **Mauricio Rodriguez**
 
 GitHub: [@MauriRodMal](https://github.com/MauriRodMal)
+
+## Capturas de pantalla
+
+### Menú principal
+
+![Menú principal del sistema](menu-principal.png)
+
+### Registro de un viaje
+
+![Registro de un viaje](registro-viaje.png)
