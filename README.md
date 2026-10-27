@@ -7,6 +7,7 @@ El sistema permite administrar compañías de transporte, terminales y viajes, i
 ## Funcionalidades
 
 ### Gestión de compañías y terminales
+
 - Mantenimiento de compañías de transporte.
 - Mantenimiento de terminales nacionales.
 - Mantenimiento de terminales internacionales.
@@ -14,6 +15,7 @@ El sistema permite administrar compañías de transporte, terminales y viajes, i
 - Listado de terminales.
 
 ### Gestión de viajes
+
 - Registro de viajes asociados a compañías y terminales existentes.
 - Validación de los datos ingresados al registrar un viaje.
 - Control de cantidad de pasajeros, precio, andén y fechas.
@@ -56,12 +58,14 @@ Proyecto académico finalizado en su versión actual.
 
 GitHub: [@MauriRodMal](https://github.com/MauriRodMal)
 
+Repositorio: [Sistema-Gestion-Terminales](https://github.com/MauriRodMal/Sistema-Gestion-Terminales)
+
 ## Capturas de pantalla
 
 ### Menú principal
 
-![Menú principal del sistema](menu-principal.PNG)
+![Menú principal del sistema](images/menu-principal.PNG)
 
 ### Registro de un viaje
 
-![Registro de un viaje](registro-viaje.PNG)
+![Registro de un viaje](images/registro-viaje.PNG)
