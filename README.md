@@ -52,14 +52,6 @@ El código se organiza en distintos archivos C# para separar las responsabilidad
 
 Proyecto académico finalizado en su versión actual.
 
-## Autor
-
-**Mauricio Rodriguez**
-
-GitHub: [@MauriRodMal](https://github.com/MauriRodMal)
-
-Repositorio: [Sistema-Gestion-Terminales](https://github.com/MauriRodMal/Sistema-Gestion-Terminales)
-
 ## Capturas de pantalla
 
 ### Menú principal
@@ -69,3 +61,11 @@ Repositorio: [Sistema-Gestion-Terminales](https://github.com/MauriRodMal/Sistema
 ### Registro de un viaje
 
 ![Registro de un viaje](images/registro-viaje.PNG)
+
+## Autor
+
+**Mauricio Rodriguez**
+
+GitHub: [@MauriRodMal](https://github.com/MauriRodMal)
+
+Repositorio: [Sistema-Gestion-Terminales](https://github.com/MauriRodMal/Sistema-Gestion-Terminales)
