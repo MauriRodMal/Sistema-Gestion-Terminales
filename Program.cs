@@ -131,8 +131,7 @@ namespace Obligatorio_POO2_2023
                                 {
                                     termnac = PidoTexto("Ingrese el codigo de la terminal: ");
 
-                                    if (termnac.Length != 6 ||
-                                        !System.Text.RegularExpressions.Regex.IsMatch(termnac, @"^[a-zA-Z]{6}$"))
+                                    if (termnac.Length != 6 || !System.Text.RegularExpressions.Regex.IsMatch(termnac, @"^[a-zA-Z]{6}$"))
                                     {
                                         Console.WriteLine("El codigo debe contener exactamente 6 letras");
                                         continue;
@@ -234,8 +233,7 @@ namespace Obligatorio_POO2_2023
                                 {
                                     termint = PidoTexto("Ingrese el codigo de la terminal: ");
 
-                                    if (termint.Length != 6 ||
-                                        !System.Text.RegularExpressions.Regex.IsMatch(termint, @"^[a-zA-Z]{6}$"))
+                                    if (termint.Length != 6 || !System.Text.RegularExpressions.Regex.IsMatch(termint, @"^[a-zA-Z]{6}$"))
                                     {
                                         Console.WriteLine("El codigo debe contener exactamente 6 letras");
                                         continue;
